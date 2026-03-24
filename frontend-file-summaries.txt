@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up routing, theme provider, and renders the GamePage as the root route.",
+  "frontend/src/pages/GamePage.tsx": "Main game page component that orchestrates game state, canvas rendering, overlays, and score display with pause functionality.",
+  "frontend/src/components/GameLayout.tsx": "Layout wrapper component providing consistent theming, background pattern, and footer with attribution across the game interface.",
+  "frontend/src/components/GameCanvas.tsx": "Core game canvas component implementing the 2D space shooter gameplay with player controls, enemies, bullets, collision detection, and particle effects.",
+  "frontend/src/components/GameOverlay.tsx": "Overlay component displaying game states including start screen, victory screen, and game over screen with instructions and restart options.",
+  "frontend/src/components/ScoreDisplay.tsx": "Score and level display component showing real-time game statistics with trophy and target icons.",
+  "frontend/src/components/PlayerFeedback.tsx": "Health bar component displaying player health status with dynamic color coding and visual feedback.",
+  "frontend/src/ai/AIOpponent.ts": "AI opponent class managing enemy spawning, movement patterns, and difficulty scaling for dynamic gameplay.",
+  "frontend/src/hooks/useGameState.ts": "Custom hook managing game state including score, level, win/lose conditions, and game lifecycle methods.",
+  "frontend/src/hooks/useGameAnimation.tsx": "Custom hook for managing game animations and visual transitions with timed cleanup.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration (placeholder for future backend game state persistence).",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining warm game-themed color palette (orange, coral, amber) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with game-specific colors, Inter font family, and custom animations for smooth visual effects."
+}

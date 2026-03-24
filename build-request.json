@@ -1,0 +1,110 @@
+{
+  "kind": "build_request",
+  "title": "Create interactive game with AI features",
+  "projectName": "AI Game",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a playable game with clear win/lose conditions and player interaction mechanics",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Create a game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game has defined rules and objectives",
+        "Player can interact with the game through UI controls",
+        "Game state updates in response to player actions",
+        "Win and lose conditions are implemented and trigger appropriate feedback"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement game state management in the backend to track player progress, scores, and game sessions",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores and retrieves game state",
+        "Player progress persists across sessions",
+        "Score tracking is accurate and reliable"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create an engaging game interface with visual feedback for player actions and game events",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game interface is visually clear and intuitive",
+        "Player actions provide immediate visual feedback",
+        "Game state changes are reflected in the UI in real-time",
+        "Interface is responsive and handles user input smoothly"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Integrate AI features into gameplay mechanics to enhance player experience or provide intelligent opponents",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-previous"
+        ],
+        "quotes": [
+          "AI-powered game project"
+        ]
+      },
+      "acceptanceCriteria": [
+        "AI functionality is integrated into core gameplay",
+        "AI behavior responds dynamically to game state",
+        "AI features enhance rather than obstruct the player experience"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Design a cohesive visual theme with a vibrant and modern aesthetic using warm accent colors (orange, coral, or amber tones), clean typography, and smooth animations that create an immersive gaming atmosphere",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual theme is consistent across all game screens",
+        "Color palette uses warm tones that complement the game concept",
+        "Typography is clear and enhances readability",
+        "Animations are smooth and contribute to game feel"
+      ]
+    }
+  ],
+  "constraints": [
+    "Game must run entirely in the browser using React and Three.js for 3D elements if needed",
+    "All game logic and state management must use Motoko backend within a single actor",
+    "No external game engines or frameworks beyond React Three Fiber for 3D"
+  ],
+  "nonGoals": [
+    "Multiplayer functionality with real-time synchronization",
+    "Mobile native app development",
+    "Integration with external AI services or APIs",
+    "Complex 3D modeling or asset creation tools"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Game logo or title graphic with vibrant warm colors and modern style (game-logo.dim_400x200.png)",
+      "Background texture or pattern for game interface with subtle geometric elements (game-background.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

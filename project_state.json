@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "AI-powered game project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Game logo or title graphic with vibrant warm colors and modern style (game-logo.dim_400x200.png)\n- Background texture or pattern for game interface with subtle geometric elements (game-background.dim_1920x1080.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-playable-game-with-clear-win-lose-conditions-and-player-interaction-mechanics",
+      "title": "Create a playable game with clear win/lose conditions and player interaction mechanics",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-engaging-game-interface-with-visual-feedback-for-player-actions-and-game-events",
+      "title": "Create an engaging game interface with visual feedback for player actions and game events",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-ai-features-into-gameplay-mechanics-to-enhance-player-experience-or-provide-intelligent-opponents",
+      "title": "Integrate AI features into gameplay mechanics to enhance player experience or provide intelligent opponents",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-with-a-vibrant-and-modern-aesthetic-using-warm-accent-colors-orange-coral-or-amber-tones-clean-typography-and-smooth-animations-that-create-an-immersive-gaming-atmosphere",
+      "title": "Design a cohesive visual theme with a vibrant and modern aesthetic using warm accent colors (orange, coral, or amber tones), clean typography, and smooth animations that create an immersive gaming atmosphere",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Implement game state management in the backend to track player progress, scores, and game sessions",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "AI Game",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
